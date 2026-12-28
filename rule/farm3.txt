@@ -1,0 +1,12 @@
+95 lemon
+105 lemon
+110 lemon
+120 lemon
+130 lemon
+165 lemon
+115 apple
+160 apple
+170 apple
+175 apple
+185 apple
+200 apple
