@@ -1,0 +1,18 @@
+ 95 1.0 lemon
+105 1.5 lemon
+110 3.0 lemon
+120 2.0 lemon
+130 2.5 lemon
+165 2.0 lemon
+115 6.5 apple
+160 6.0 apple
+170 6.5 lemon
+175 8.0 apple
+185 7.0 apple
+200 7.5 apple
+ 60 6.0 plum
+ 70 7.0 plum
+ 55 7.5 plum
+ 80 6.5 plum
+ 65 8.0 plum
+ 75 5.5 plum
