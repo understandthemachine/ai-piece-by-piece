@@ -1,0 +1,90 @@
+165 2.5 lemon
+130 3.5 lemon
+135 1.5 lemon
+110 2.5 lemon
+100 2.5 lemon
+110 3.0 lemon
+100 4.0 lemon
+110 0.5 lemon
+145 3.0 lemon
+105 3.5 lemon
+125 3.5 lemon
+105 3.5 lemon
+ 90 5.0 lemon
+ 95 3.0 lemon
+120 3.5 lemon
+115 4.0 lemon
+ 45 3.0 lemon
+115 2.5 lemon
+150 2.0 lemon
+115 1.0 lemon
+125 1.5 lemon
+ 85 6.0 lemon
+130 3.0 lemon
+120 1.5 lemon
+ 95 4.0 lemon
+ 75 3.5 lemon
+ 80 3.5 lemon
+ 95 5.5 lemon
+140 2.5 lemon
+ 80 2.5 lemon
+160 4.5 apple
+170 7.0 apple
+160 5.0 apple
+180 5.5 apple
+185 5.5 apple
+200 5.5 apple
+135 6.0 apple
+145 4.5 apple
+160 6.5 apple
+110 5.5 apple
+160 5.5 apple
+180 4.0 apple
+180 5.5 apple
+165 5.5 apple
+155 5.0 apple
+170 8.5 apple
+190 7.0 apple
+175 5.0 apple
+175 8.5 apple
+130 7.0 apple
+185 6.0 apple
+180 7.5 apple
+215 7.5 apple
+205 6.0 apple
+185 6.0 apple
+170 5.5 apple
+180 7.5 apple
+160 6.0 apple
+180 6.0 apple
+185 6.0 apple
+ 65 5.0 plum
+ 95 7.0 plum
+105 6.5 plum
+ 90 4.0 plum
+110 5.0 plum
+105 4.5 plum
+ 70 6.0 plum
+ 75 5.0 plum
+100 7.0 plum
+ 90 5.5 plum
+ 70 5.5 plum
+ 75 6.0 plum
+100 6.0 plum
+ 70 5.5 plum
+110 6.5 plum
+ 90 6.5 plum
+ 95 6.0 plum
+105 7.0 plum
+ 40 6.0 plum
+140 4.5 plum
+ 85 7.5 plum
+ 85 7.5 plum
+ 60 4.5 plum
+ 80 5.0 plum
+ 65 7.0 plum
+ 90 6.0 plum
+ 80 6.5 plum
+ 85 5.0 plum
+ 95 6.5 plum
+ 85 7.0 plum
