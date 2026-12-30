@@ -11,9 +11,11 @@ The programs and data from the YouTube series "AI, Piece by Piece", on the chann
 | 5 | Finding groups without names | `groups` |
 | 6 | Decision trees | `tree` |
 | 7 | Fitting a line | `line` |
-| 8 | One neuron | `neuron` |
-| 9 | A small neural network | `network` |
-| 10 | From here to ChatGPT | `words` |
+| 8 | Gradient descent | `line` |
+| 9 | One neuron | `neuron` |
+| 10 | A small neural network | `network` |
+| 11 | Reading numbers | `network` |
+| 12 | From here to ChatGPT | `words` |
 
 Each folder is added when its episode comes out.
 
